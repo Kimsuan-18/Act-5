@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Story+Script&display=swap');
+body {
+   
+            font-family: 'Story Script', sans-serif;
+            background-color: #ffffff;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            background-color: #ff914d;
+            color: rgb(0, 0, 0);
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .contenido {
+            padding: 0 20px;
+            margin-bottom: 30px;
+        }
+
+        ol, ul, dl {
+            background-color: #fff6f0;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        li {
+            margin: 5px 0;
+        }
+
+        dt {
+            font-weight: bold;
+            color: #e67e22;
+        }
+
+        dd {
+            margin-left: 20px;
+        }
+
+        p {
+            padding: 0 20px;
+            margin-bottom: 20px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #ccc;
+            margin: 20px 0;
+        }
+
+        .izquierda {
+            text-align: left;
+        }
+
+        .derecha {
+            text-align: right;
+        }
+
+        .centrado {
+            text-align: center;
+        }
+
+        .justificado {
+            text-align: justify;
+        }
+
+       
+        table {
+            width: 90%;
+            margin: 0 auto 30px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #ffa366;
+            color: white;
+        }
+
+        .col-peliculas {
+            background-color: #ffe0cc;
+        }
+
+        .col-series {
+            background-color: #d6f5d6;
+        }
+
+        
+.celda-imagen img,
+.celda-imagenn img,
+.img-tabla {
+    width: 90%;
+    max-height: 400px; 
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.col-peliculas{
+    background-color: #e67e22;
+     color: rgb(0, 0, 0);
+}
+
+
+.col-series{
+background-color: #682800;
+ color: rgb(0, 0, 0);
+}
+
+        .contenedor {
+            text-align: center;
+        }
+
+.contenido {
+     width: 350px;
+    align-items: center;    
+      height: auto;    
+      display: block;
+}
+  
+.imagen { 
+    width: 30px;
+    margin: 20px;
+    display: block;
+    transition: transform 0.3s ease;
+
+}
+.imagen:hover {
+    transform: scale(1.1);
+}
+
+    @keyframes mover {
+      0%   { transform: translateX(0); }
+      50%  { transform: translateX(100px); }
+      100% { transform: translateX(0); }
+    }
+    h1 {
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
